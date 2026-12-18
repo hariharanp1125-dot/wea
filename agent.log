@@ -1,0 +1,254 @@
+2026-12-16 15:43:53,827  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:43:53,828  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:43:53,828  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:43:53,829  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:44:01,570  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:44:01,571  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:44:01,571  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:44:01,572  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:44:01,604  ERROR   Missing GMAIL_ADDRESS. Add it to the .env file.
+2026-12-16 15:47:17,635  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:17,636  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:17,637  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:17,638  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:24,848  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:24,849  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:24,849  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:24,850  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:47:24,874  ERROR   Missing GMAIL_ADDRESS. Add it to the .env file.
+2026-12-16 15:48:55,539  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:48:55,540  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:48:55,541  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:48:55,541  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:49:00,826  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:49:00,826  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:49:00,827  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:49:00,827  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 15:49:00,873  ERROR   Missing GMAIL_ADDRESS. Add it to the .env file.
+2026-12-16 18:06:26,601  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 18:06:26,602  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 18:06:26,603  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 18:06:26,603  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-16 18:06:26,630  ERROR   Missing GMAIL_ADDRESS. Add it to the .env file.
+2026-12-16 18:14:17,286  ERROR   Missing RECEIVER_EMAIL. Add it to the .env file.
+2026-12-16 18:18:23,647  ERROR   Missing RECEIVER_EMAIL. Add it to the .env file.
+2026-12-16 18:18:40,644  ERROR   Missing RECEIVER_EMAIL. Add it to the .env file.
+2026-12-16 18:23:06,675  INFO    Mail sent to hariharanp1125@gmail.com
+2026-12-16 18:33:22,681  INFO    Next mail at 17 Dec 06:30:00 IST
+2026-12-17 10:33:53,592  ERROR   HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=11.0168&longitude=76.9558&timezone=Asia%2FKolkata&forecast_days=3&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&hourly=temperature_2m%2Capparent_temperature%2Cprecipitation_probability%2Cprecipitation%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m%2Cvisibility%2Cuv_index&daily=temperature_2m_max%2Ctemperature_2m_min%2Csunrise%2Csunset (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.open-meteo.com', port=443) at 0x24f93ff4550>, 'Connection to api.open-meteo.com timed out. (connect timeout=20)'))
+2026-12-17 10:35:02,479  ERROR   HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=11.0168&longitude=76.9558&timezone=Asia%2FKolkata&forecast_days=3&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&hourly=temperature_2m%2Capparent_temperature%2Cprecipitation_probability%2Cprecipitation%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m%2Cvisibility%2Cuv_index&daily=temperature_2m_max%2Ctemperature_2m_min%2Csunrise%2Csunset (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.open-meteo.com', port=443) at 0x24f93ff4cd0>, 'Connection to api.open-meteo.com timed out. (connect timeout=20)'))
+2026-12-17 10:53:41,142  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:53:41,143  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:53:41,143  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:53:41,143  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:53:41,158  ERROR   Missing GMAIL_ADDRESS. Add it to the .env file.
+2026-12-17 10:56:23,451  WARNING Could not list Groq models: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:56:23,452  WARNING openai/gpt-oss-120b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:56:23,453  WARNING openai/gpt-oss-20b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:56:23,454  WARNING qwen/qwen3.8-27b failed: Missing GROQ_API_KEY. Add it to the .env file.
+2026-12-17 10:56:23,456  ERROR   Missing GMAIL_ADDRESS. Add it to the .env file.
+2026-12-17 11:04:14,775  ERROR   Missing GMAIL_APP_PASSWORD. Add it to the .env file.
+2026-12-17 11:09:38,989  INFO    Mail sent to hariharanp1125@gmail.com
+2026-12-17 11:46:44,533  ERROR   Weather and news email failed.
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 311, in main
+    send(report)
+    ~~~~^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 298, in send
+    server = smtp_login()
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 286, in smtp_login
+    server.login(env("GMAIL_ADDRESS"), env("GMAIL_APP_PASSWORD").replace(" ", ""))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-17 11:51:11,729  ERROR   Weather and news email failed.
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 311, in main
+    send(report)
+    ~~~~^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 298, in send
+    server = smtp_login()
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 286, in smtp_login
+    server.login(env("GMAIL_ADDRESS"), env("GMAIL_APP_PASSWORD").replace(" ", ""))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-17 11:54:52,209  ERROR   Weather and news email failed.
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 311, in main
+    send(report)
+    ~~~~^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 298, in send
+    server = smtp_login()
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 286, in smtp_login
+    server.login(env("GMAIL_ADDRESS"), env("GMAIL_APP_PASSWORD").replace(" ", ""))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-17 11:58:15,363  ERROR   Weather and news email failed.
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 311, in main
+    send(report)
+    ~~~~^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 298, in send
+    server = smtp_login()
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 286, in smtp_login
+    server.login(env("GMAIL_ADDRESS"), env("GMAIL_APP_PASSWORD").replace(" ", ""))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-17 12:00:34,845  ERROR   Weather and news email failed.
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 311, in main
+    send(report)
+    ~~~~^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 298, in send
+    server = smtp_login()
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 286, in smtp_login
+    server.login(env("GMAIL_ADDRESS"), env("GMAIL_APP_PASSWORD").replace(" ", ""))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-17 12:00:48,733  ERROR   Weather and news email failed.
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 311, in main
+    send(report)
+    ~~~~^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 298, in send
+    server = smtp_login()
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 286, in smtp_login
+    server.login(env("GMAIL_ADDRESS"), env("GMAIL_APP_PASSWORD").replace(" ", ""))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-17 12:08:06,529  ERROR   Weather and news email failed.
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 316, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 311, in main
+    send(report)
+    ~~~~^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 298, in send
+    server = smtp_login()
+  File "C:\Users\DELL\OneDrive\Documents - Copy\weather\weather_agent.py", line 286, in smtp_login
+    server.login(env("GMAIL_ADDRESS"), env("GMAIL_APP_PASSWORD").replace(" ", ""))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
